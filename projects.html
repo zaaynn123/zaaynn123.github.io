@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projects · Muhammad Zain Ul Abedeen</title>
+<meta name="description" content="Muhammad Zain Ul Abedeen, mechatronics engineer working on robotics, autonomous systems, real-time control and embedded AI.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap">
+<style>
+[hidden]{display:none !important}
+html{scroll-behavior:smooth}
+body{margin:0}
+a{color:#16181D;text-decoration:none}
+a:hover{text-decoration:underline;text-underline-offset:3px}
+a:focus-visible{outline:2px solid #C9A55C;outline-offset:3px}
+.navlink:hover{color:#C9A55C !important;text-decoration:none}
+.lift{transition:transform .25s ease, box-shadow .25s ease}
+.lift:hover{
+  transform:translateY(-4px) !important;
+  box-shadow:0 14px 30px rgba(15,23,42,0.12) !important;
+}
+.rise{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
+@keyframes rise{
+  from{opacity:0;transform:translateY(18px)}
+  to{opacity:1;transform:none}
+}
+.gridbg{
+  position:absolute;
+  inset:0;
+  background-image:radial-gradient(rgba(255,255,255,0.09) 1px, transparent 1px);
+  background-size:24px 24px;
+  animation:drift 24s linear infinite;
+}
+@keyframes drift{
+  to{background-position:24px 24px}
+}
+@media (prefers-reduced-motion: reduce){
+  *{animation:none !important;transition:none !important}
+}
+</style>
+</head>
+<body>
+<div style="width: 100%; background: #F7F6F2; color: #16181D; font-family: 'Inter', system-ui, sans-serif; font-size: 16px; line-height: 1.55">
+
+<!-- Header -->
+<div style="position: relative; overflow: hidden; width: 100%; background-color: #12161C; color: #FFFFFF">
+<div class="gridbg" aria-hidden="true"></div>
+<div style="position: relative; max-width: 1120px; margin: 0 auto; padding: 12px 32px 72px 32px; box-sizing: border-box; display: flex; flex-direction: column; gap: 48px">
+
+<nav style="display: flex; flex-wrap: wrap; gap: 0 22px">
+<a class="navlink" href="index.html" style="display: inline-block; padding: 12px 2px; font-size: 15px; color: #E8E5DE">Home</a>
+<a class="navlink" href="projects.html" style="display: inline-block; padding: 12px 2px; font-size: 15px; font-weight: 600; color: #FFFFFF; border-bottom: 2px solid #C9A55C">Projects</a>
+<a class="navlink" href="certificates.html" style="display: inline-block; padding: 12px 2px; font-size: 15px; color: #E8E5DE">Certificates</a>
+</nav>
+
+<div class="rise" style="display: flex; flex-direction: column; gap: 20px; max-width: 720px">
+<span style="font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 14px; letter-spacing: 0.06em; text-transform: uppercase; color: #C9A55C">Muhammad Zain Ul Abedeen</span>
+<h1 style="margin: 0; font-family: 'Space Grotesk', 'Inter', system-ui, sans-serif; font-size: clamp(40px, 6vw, 64px); line-height: 1.05; font-weight: 700; letter-spacing: -0.03em; text-wrap: balance">Projects</h1>
+<p style="margin: 0; font-size: 18px; line-height: 1.55; color: #B9BEC6">Control, power and connected-systems work at embinx, covering motor drives, energy measurement, HVAC, power management, security, wireless localisation and IoT.</p>
+</div>
+
+</div>
+</div>
+
+<!-- Projects -->
+<div style="max-width: 1120px; margin: 0 auto; padding: 80px 32px 96px 32px; box-sizing: border-box">
+<div style="display: flex; flex-wrap: wrap; gap: 24px">
+
+<div class="lift" style="flex: 1 1 440px; min-width: 0; box-sizing: border-box; background: #FFFFFF; border: 1px solid #E4E0D6; border-radius: 12px; padding: 28px; box-shadow: 0 1px 2px rgba(15,23,42,0.05); display: flex; flex-direction: column; gap: 14px">
+<span style="align-self: flex-start; font-size: 12px; font-weight: 600; letter-spacing: 0.04em; padding: 5px 10px; border-radius: 999px; background: #E2EDEF; color: #1E5A6E">embinx</span>
+<h3 style="margin: 0; font-size: 21px; line-height: 1.3; font-weight: 600">CANopen node discovery redesign</h3>
+<p style="margin: 0; font-size: 15px; color: #5A6270">Redesigned node discovery and address assignment. Per-node processing time dropped by 82.5%, from 20 to 3.5 seconds, with support for up to 64 nodes.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto">
+<span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #EFEDE6; border: 1px solid #DDD8CC">CANopen</span>
+<span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #EFEDE6; border: 1px solid #DDD8CC">CAN/FDCAN</span>
+</div>
+</div>
+
+<div class="lift" style="flex: 1 1 440px; min-width: 0; box-sizing: border-box; background: #FFFFFF; border: 1px solid #E4E0D6; border-radius: 12px; padding: 28px; box-shadow: 0 1px 2px rgba(15,23,42,0.05); display: flex; flex-direction: column; gap: 14px">
+<span style="align-self: flex-start; font-size: 12px; font-weight: 600; letter-spacing: 0.04em; padding: 5px 10px; border-radius: 999px; background: #E2EDEF; color: #1E5A6E">embinx</span>
+<h3 style="margin: 0; font-size: 21px; line-height: 1.3; font-weight: 600">Dual bootloader with fail-safe recovery</h3>
+<p style="margin: 0; font-size: 15px; color: #5A6270">Dual-bootloader architecture with automatic recovery and firmware update. I also investigated recurring update failures to improve reliability in the field.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto">
+<span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #EFEDE6; border: 1px solid #DDD8CC">Bootloader</span>
+<span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #EFEDE6; border: 1px solid #DDD8CC">Firmware update</span>
+<span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #EFEDE6; border: 1px solid #DDD8CC">HIL testing</span>
+</div>
+</div>
+
+<div class="lift" style="flex: 1 1 440px; min-width: 0; box-sizing: border-box; background: #FFFFFF; border: 1px solid #E4E0D6; border-radius: 12px; padding: 28px; box-shadow: 0 1px 2px rgba(15,23,42,0.05); display: flex; flex-direction: column; gap: 14px">
+<span style="align-self: flex-start; font-size: 12px; font-weight: 600; letter-spacing: 0.04em; padding: 5px 10px; border-radius: 999px; background: #E2EDEF; color: #1E5A6E">embinx</span>
+<h3 style="margin: 0; font-size: 21px; line-height: 1.3; font-weight: 600">STM32 embedded security</h3>
+<p style="margin: 0; font-size: 15px; color: #5A6270">Secure boot and firmware install with SBSFU and SFI, hardware-accelerated cryptography, and OTFDEC encryption with on-the-fly decryption of external Flash. PSA Crypto integrated with wolfSSL.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto">
+<span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #EFEDE6; border: 1px solid #DDD8CC">SBSFU</span>
+<span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #EFEDE6; border: 1px solid #DDD8CC">SFI</span>
+<span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #EFEDE6; border: 1px solid #DDD8CC">OTFDEC</span>
+<span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #EFEDE6; border: 1px solid #DDD8CC">PSA Crypto</span>
+<span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #EFEDE6; border: 1px solid #DDD8CC">wolfSSL</span>
+</div>
+</div>
+
+<div class="lift" style="flex: 1 1 440px; min-width: 0; box-sizing: border-box; background: #FFFFFF; border: 1px solid #E4E0D6; border-radius: 12px; padding: 28px; box-shadow: 0 1px 2px rgba(15,23,42,0.05); display: flex; flex-direction: column; gap: 14px">
+<span style="align-self: flex-start; font-size: 12px; font-weight: 600; letter-spacing: 0.04em; padding: 5px 10px; border-radius: 999px; background: #E2EDEF; color: #1E5A6E">embinx</span>
+<h3 style="margin: 0; font-size: 21px; line-height: 1.3; font-weight: 600">BLE asset localisation</h3>
+<p style="margin: 0; font-size: 15px; color: #5A6270">Locates assets by combining Angle of Arrival positioning with RSSI-based distance estimation, smoothed with Kalman filtering.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto">
+<span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #EFEDE6; border: 1px solid #DDD8CC">BLE</span>
+<span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #EFEDE6; border: 1px solid #DDD8CC">Angle of Arrival</span>
+<span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #EFEDE6; border: 1px solid #DDD8CC">RSSI</span>
+<span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #EFEDE6; border: 1px solid #DDD8CC">Kalman filter</span>
+</div>
+</div>
+
+<div class="lift" style="flex: 1 1 440px; min-width: 0; box-sizing: border-box; background: #FFFFFF; border: 1px solid #E4E0D6; border-radius: 12px; padding: 28px; box-shadow: 0 1px 2px rgba(15,23,42,0.05); display: flex; flex-direction: column; gap: 14px">
+<span style="align-self: flex-start; font-size: 12px; font-weight: 600; letter-spacing: 0.04em; padding: 5px 10px; border-radius: 999px; background: #E2EDEF; color: #1E5A6E">embinx</span>
+<h3 style="margin: 0; font-size: 21px; line-height: 1.3; font-weight: 600">HVAC control and fire protection</h3>
+<p style="margin: 0; font-size: 15px; color: #5A6270">PID-based control of temperature, humidity and valve actuation, plus fire-protection functions that detect human presence and respond automatically.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto">
+<span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #EFEDE6; border: 1px solid #DDD8CC">PID control</span>
+<span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #EFEDE6; border: 1px solid #DDD8CC">HVAC</span>
+<span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #EFEDE6; border: 1px solid #DDD8CC">Presence detection</span>
+</div>
+</div>
+
+<div class="lift" style="flex: 1 1 440px; min-width: 0; box-sizing: border-box; background: #FFFFFF; border: 1px solid #E4E0D6; border-radius: 12px; padding: 28px; box-shadow: 0 1px 2px rgba(15,23,42,0.05); display: flex; flex-direction: column; gap: 14px">
+<span style="align-self: flex-start; font-size: 12px; font-weight: 600; letter-spacing: 0.04em; padding: 5px 10px; border-radius: 999px; background: #E2EDEF; color: #1E5A6E">embinx</span>
+<h3 style="margin: 0; font-size: 21px; line-height: 1.3; font-weight: 600">Dual-core variable-frequency drive</h3>
+<p style="margin: 0; font-size: 15px; color: #5A6270">An STM32 runs real-time motor control while an ESP32 provides web-based monitoring, configuration and remote operation.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto">
+<span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #EFEDE6; border: 1px solid #DDD8CC">STM32</span>
+<span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #EFEDE6; border: 1px solid #DDD8CC">ESP32</span>
+<span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #EFEDE6; border: 1px solid #DDD8CC">Motor control</span>
+</div>
+</div>
+
+<div class="lift" style="flex: 1 1 440px; min-width: 0; box-sizing: border-box; background: #FFFFFF; border: 1px solid #E4E0D6; border-radius: 12px; padding: 28px; box-shadow: 0 1px 2px rgba(15,23,42,0.05); display: flex; flex-direction: column; gap: 14px">
+<span style="align-self: flex-start; font-size: 12px; font-weight: 600; letter-spacing: 0.04em; padding: 5px 10px; border-radius: 999px; background: #E2EDEF; color: #1E5A6E">embinx</span>
+<h3 style="margin: 0; font-size: 21px; line-height: 1.3; font-weight: 600">Class 0.2 three-phase energy analyser</h3>
+<p style="margin: 0; font-size: 15px; color: #5A6270">Firmware on an Atmel SAM Energy Meter IC with real-time energy measurement, Modbus RTU/TCP communication and cloud connectivity.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto">
+<span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #EFEDE6; border: 1px solid #DDD8CC">Atmel SAM</span>
+<span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #EFEDE6; border: 1px solid #DDD8CC">Modbus RTU/TCP</span>
+<span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #EFEDE6; border: 1px solid #DDD8CC">Cloud</span>
+</div>
+</div>
+
+<div class="lift" style="flex: 1 1 440px; min-width: 0; box-sizing: border-box; background: #FFFFFF; border: 1px solid #E4E0D6; border-radius: 12px; padding: 28px; box-shadow: 0 1px 2px rgba(15,23,42,0.05); display: flex; flex-direction: column; gap: 14px">
+<span style="align-self: flex-start; font-size: 12px; font-weight: 600; letter-spacing: 0.04em; padding: 5px 10px; border-radius: 999px; background: #E2EDEF; color: #1E5A6E">embinx</span>
+<h3 style="margin: 0; font-size: 21px; line-height: 1.3; font-weight: 600">IoT smart irrigation</h3>
+<p style="margin: 0; font-size: 15px; color: #5A6270">Remote monitoring and control over Wi-Fi, GSM and LoRaWAN, with over-the-air firmware updates.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto">
+<span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #EFEDE6; border: 1px solid #DDD8CC">Wi-Fi</span>
+<span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #EFEDE6; border: 1px solid #DDD8CC">GSM</span>
+<span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #EFEDE6; border: 1px solid #DDD8CC">LoRaWAN</span>
+<span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #EFEDE6; border: 1px solid #DDD8CC">OTA</span>
+</div>
+</div>
+
+<div class="lift" style="flex: 1 1 440px; min-width: 0; box-sizing: border-box; background: #FFFFFF; border: 1px solid #E4E0D6; border-radius: 12px; padding: 28px; box-shadow: 0 1px 2px rgba(15,23,42,0.05); display: flex; flex-direction: column; gap: 14px">
+<span style="align-self: flex-start; font-size: 12px; font-weight: 600; letter-spacing: 0.04em; padding: 5px 10px; border-radius: 999px; background: #E2EDEF; color: #1E5A6E">embinx</span>
+<h3 style="margin: 0; font-size: 21px; line-height: 1.3; font-weight: 600">PMIC firmware R&amp;D</h3>
+<p style="margin: 0; font-size: 15px; color: #5A6270">Firmware for a power-management IC covering power sequencing, voltage and current monitoring, fault detection and automatic protection.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto">
+<span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #EFEDE6; border: 1px solid #DDD8CC">PMIC</span>
+<span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #EFEDE6; border: 1px solid #DDD8CC">Power sequencing</span>
+<span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #EFEDE6; border: 1px solid #DDD8CC">Fault detection</span>
+</div>
+</div>
+
+<div class="lift" style="flex: 1 1 440px; min-width: 0; box-sizing: border-box; background: #FFFFFF; border: 1px solid #E4E0D6; border-radius: 12px; padding: 28px; box-shadow: 0 1px 2px rgba(15,23,42,0.05); display: flex; flex-direction: column; gap: 14px">
+<span style="align-self: flex-start; font-size: 12px; font-weight: 600; letter-spacing: 0.04em; padding: 5px 10px; border-radius: 999px; background: #E2EDEF; color: #1E5A6E">embinx</span>
+<h3 style="margin: 0; font-size: 21px; line-height: 1.3; font-weight: 600">Battery rack and connected devices</h3>
+<p style="margin: 0; font-size: 15px; color: #5A6270">Firmware for battery racks and connected devices, including migration from HTTP to MQTT and device provisioning.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto">
+<span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #EFEDE6; border: 1px solid #DDD8CC">MQTT</span>
+<span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #EFEDE6; border: 1px solid #DDD8CC">Provisioning</span>
+<span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #EFEDE6; border: 1px solid #DDD8CC">Battery systems</span>
+</div>
+</div>
+
+</div>
+</div>
+
+<!-- Footer -->
+<div style="width: 100%; background-color: #0D1015; color: #FFFFFF">
+<div style="max-width: 1120px; margin: 0 auto; padding: 48px 32px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px 48px">
+<span style="font-family: 'Space Grotesk', 'Inter', system-ui, sans-serif; font-size: 20px; font-weight: 600">Muhammad Zain Ul Abedeen</span>
+<div style="display: flex; flex-wrap: wrap; gap: 4px 28px">
+<span style="display: inline-block; padding: 10px 0; font-size: 15px; color: #FFFFFF; overflow-wrap: anywhere; user-select: all">zainulabedeen729@gmail.com</span>
+<a href="https://www.linkedin.com/in/muhammad-zain-ul-abedeen-8758b928b/" style="display: inline-block; padding: 10px 0; font-size: 15px; color: #FFFFFF">LinkedIn</a>
+<a href="https://github.com/zaaynn123" style="display: inline-block; padding: 10px 0; font-size: 15px; color: #FFFFFF">GitHub</a>
+</div>
+</div>
+</div>
+
+</div>
+
+</body>
+</html>
