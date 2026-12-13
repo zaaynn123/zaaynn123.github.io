@@ -4,6 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Projects · Muhammad Zain Ul Abedeen</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta name="theme-color" content="#050505">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Projects · Muhammad Zain Ul Abedeen">
+<meta property="og:description" content="Robotics, embedded firmware, computer vision and FPGA projects, and professional work on motor drives, energy metering and control systems, by Muhammad Zain Ul Abedeen.">
+<meta property="og:url" content="https://zaaynn123.github.io/projects.html">
+<meta property="og:image" content="https://zaaynn123.github.io/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="description" content="Muhammad Zain Ul Abedeen, mechatronics engineer working on robotics, autonomous systems, real-time control and embedded AI.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap">
@@ -11,14 +22,14 @@
 [hidden]{display:none !important}
 html{scroll-behavior:smooth}
 body{margin:0}
-a{color:#17191C;text-decoration:none}
+a{color:#F2F2F2;text-decoration:none}
 a:hover{text-decoration:underline;text-underline-offset:3px}
-a:focus-visible{outline:2px solid #9DAABB;outline-offset:3px}
-.navlink:hover{color:#9DAABB !important;text-decoration:none}
+a:focus-visible{outline:2px solid #6E9BF5;outline-offset:3px}
+.navlink:hover{color:#6E9BF5 !important;text-decoration:none}
 .lift{transition:transform .25s ease, box-shadow .25s ease}
 .lift:hover{
   transform:translateY(-4px) !important;
-  box-shadow:0 14px 30px rgba(15,23,42,0.12) !important;
+  box-shadow:0 14px 30px rgba(0,0,0,0.35) !important;
 }
 .rise{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
 @keyframes rise{
@@ -38,153 +49,246 @@ a:focus-visible{outline:2px solid #9DAABB;outline-offset:3px}
 @media (prefers-reduced-motion: reduce){
   *{animation:none !important;transition:none !important}
 }
+.card-img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;background:#111}
+.repo:hover{color:#6E9BF5 !important;text-decoration:none}
+.pro p{margin:0;font-size:15.5px;line-height:1.65;color:#B5B5B5}
+.pro p b{color:#E8E8E8;font-weight:600}
 </style>
 </head>
 <body>
-<div style="width: 100%; background: #F3F4F5; color: #17191C; font-family: 'Inter', system-ui, sans-serif; font-size: 16px; line-height: 1.55">
+<div style="width: 100%; background: #0A0A0A; color: #F2F2F2; font-family: 'Inter', system-ui, sans-serif; font-size: 16px; line-height: 1.55">
 
 <!-- Header -->
-<div style="position: relative; overflow: hidden; width: 100%; background-color: #171A1F; color: #FFFFFF">
+<div style="position: relative; overflow: hidden; width: 100%; background-color: #050505; color: #FFFFFF">
 <div class="gridbg" aria-hidden="true"></div>
 <div style="position: relative; max-width: 1120px; margin: 0 auto; padding: 12px 32px 72px 32px; box-sizing: border-box; display: flex; flex-direction: column; gap: 48px">
 
 <nav style="display: flex; flex-wrap: wrap; gap: 0 22px">
-<a class="navlink" href="index.html" style="display: inline-block; padding: 12px 2px; font-size: 15px; color: #E6E8EB">Home</a>
-<a class="navlink" href="projects.html" style="display: inline-block; padding: 12px 2px; font-size: 15px; font-weight: 600; color: #FFFFFF; border-bottom: 2px solid #9DAABB">Projects</a>
-<a class="navlink" href="certificates.html" style="display: inline-block; padding: 12px 2px; font-size: 15px; color: #E6E8EB">Certificates</a>
+<a class="navlink" href="index.html" style="display: inline-block; padding: 12px 2px; font-size: 15px; color: #E5E5E5">Home</a>
+<a class="navlink" href="projects.html" style="display: inline-block; padding: 12px 2px; font-size: 15px; font-weight: 600; color: #FFFFFF; border-bottom: 2px solid #2F6FED">Projects</a>
+<a class="navlink" href="certificates.html" style="display: inline-block; padding: 12px 2px; font-size: 15px; color: #E5E5E5">Certificates</a>
 </nav>
 
-<div class="rise" style="display: flex; flex-direction: column; gap: 20px; max-width: 720px">
-<span style="font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 14px; letter-spacing: 0.06em; text-transform: uppercase; color: #9DAABB">Muhammad Zain Ul Abedeen</span>
+<div class="rise" style="display: flex; flex-direction: column; gap: 20px; max-width: 760px">
+<span style="font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 14px; letter-spacing: 0.06em; text-transform: uppercase; color: #6E9BF5">Muhammad Zain Ul Abedeen</span>
 <h1 style="margin: 0; font-family: 'Space Grotesk', 'Inter', system-ui, sans-serif; font-size: clamp(40px, 6vw, 64px); line-height: 1.05; font-weight: 700; letter-spacing: -0.03em; text-wrap: balance">Projects</h1>
-<p style="margin: 0; font-size: 18px; line-height: 1.55; color: #B5BBC4">Control, power and connected-systems work at embinx, covering motor drives, energy measurement, HVAC, power management, security, wireless localisation and IoT.</p>
+<p style="margin: 0; font-size: 18px; line-height: 1.55; color: #BDBDBD">Personal and academic projects with their source code, followed by the products I have developed professionally, from motor drives and energy metering to building control.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<a href="#personal" style="display: inline-block; padding: 10px 18px; border-radius: 8px; background: #2F6FED; color: #FFFFFF; font-size: 15px; font-weight: 600">Personal projects</a>
+<a href="#professional" style="display: inline-block; padding: 10px 18px; border-radius: 8px; border: 1px solid #3A3A3A; color: #F2F2F2; font-size: 15px; font-weight: 600">Professional work</a>
+</div>
 </div>
 
 </div>
 </div>
 
-<!-- Projects -->
-<div style="max-width: 1120px; margin: 0 auto; padding: 80px 32px 96px 32px; box-sizing: border-box">
+<!-- Personal projects -->
+<div id="personal" style="max-width: 1120px; margin: 0 auto; padding: 80px 32px 40px 32px; box-sizing: border-box; scroll-margin-top: 16px">
+
+<div style="display: flex; flex-direction: column; gap: 12px; max-width: 760px">
+<span style="font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: #6E9BF5">Open source</span>
+<h2 style="margin: 0; font-family: 'Space Grotesk', 'Inter', system-ui, sans-serif; font-size: clamp(28px, 4vw, 38px); line-height: 1.15; font-weight: 700; letter-spacing: -0.02em">Personal and academic projects</h2>
+<p style="margin: 0; font-size: 16px; color: #A3A3A3">Each project has its full source code, documentation and results on GitHub.</p>
+</div>
+
+<h3 style="margin: 48px 0 20px 0; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: #8A8A8A; font-weight: 500">Robotics</h3>
 <div style="display: flex; flex-wrap: wrap; gap: 24px">
+<div class="lift" style="flex: 1 1 320px; max-width: 100%; min-width: 0; box-sizing: border-box; background: #161616; border: 1px solid #2A2A2A; border-radius: 12px; overflow: hidden; box-shadow: 0 1px 2px rgba(15,23,42,0.05); display: flex; flex-direction: column">
+<a href="https://github.com/zaaynn123/Fruit-Harvesting-Robot" tabindex="-1" aria-hidden="true"><img class="card-img" src="assets/projects/fruit.jpg" alt="The robot beside a tree with harvested fruit in its hopper" loading="lazy" width="720" height="450"></a>
+<div style="padding: 24px; display: flex; flex-direction: column; gap: 12px; flex: 1">
+<h3 style="margin: 0; font-size: 20px; line-height: 1.3; font-weight: 600"><a href="https://github.com/zaaynn123/Fruit-Harvesting-Robot" style="color: #F2F2F2">Fruit-Harvesting Robot</a></h3>
+<p style="margin: 0; font-size: 15px; color: #A3A3A3">An autonomous line-following robot that finds each tree, checks the fruit with two colour sensors, sweeps only ripe fruit into its hopper and unloads it at the end of the run. Arduino Mega firmware written as a state machine with simulation tests, a custom dual H-bridge motor driver, and a CAD model of the base with an ANSYS stress analysis.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; padding-top: 4px"><span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #1E1E1E; border: 1px solid #333333">Arduino Mega</span><span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #1E1E1E; border: 1px solid #333333">Colour sensing</span><span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #1E1E1E; border: 1px solid #333333">State machine</span><span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #1E1E1E; border: 1px solid #333333">H-bridge</span><span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #1E1E1E; border: 1px solid #333333">SolidWorks</span><span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #1E1E1E; border: 1px solid #333333">ANSYS</span></div>
+<a class="repo" href="https://github.com/zaaynn123/Fruit-Harvesting-Robot" style="font-size: 14px; font-weight: 600; color: #6E9BF5">View on GitHub &rarr;</a>
+</div>
+</div>
+<div class="lift" style="flex: 1 1 320px; max-width: 100%; min-width: 0; box-sizing: border-box; background: #161616; border: 1px solid #2A2A2A; border-radius: 12px; overflow: hidden; box-shadow: 0 1px 2px rgba(15,23,42,0.05); display: flex; flex-direction: column">
+<a href="https://github.com/zaaynn123/Stair-Climbing-Robot" tabindex="-1" aria-hidden="true"><img class="card-img" src="assets/projects/stair.jpg" alt="The stair-climbing robot CAD model from three angles" loading="lazy" width="720" height="450"></a>
+<div style="padding: 24px; display: flex; flex-direction: column; gap: 12px; flex: 1">
+<h3 style="margin: 0; font-size: 20px; line-height: 1.3; font-weight: 600"><a href="https://github.com/zaaynn123/Stair-Climbing-Robot" style="color: #F2F2F2">Stair-Climbing Robot</a></h3>
+<p style="margin: 0; font-size: 15px; color: #A3A3A3">A complete SolidWorks assembly of a three-section robot that climbs stairs by lifting one section at a time and shifting a counterweight to stay balanced. 44 parts, based on James Bruton's open-source design, with an STL model that can be rotated in the browser.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; padding-top: 4px"><span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #1E1E1E; border: 1px solid #333333">SolidWorks</span><span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #1E1E1E; border: 1px solid #333333">Mechanism design</span><span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #1E1E1E; border: 1px solid #333333">Assembly modelling</span></div>
+<a class="repo" href="https://github.com/zaaynn123/Stair-Climbing-Robot" style="font-size: 14px; font-weight: 600; color: #6E9BF5">View on GitHub &rarr;</a>
+</div>
+</div>
+<div class="lift" style="flex: 1 1 320px; max-width: 100%; min-width: 0; box-sizing: border-box; background: #161616; border: 1px solid #2A2A2A; border-radius: 12px; overflow: hidden; box-shadow: 0 1px 2px rgba(15,23,42,0.05); display: flex; flex-direction: column">
 
-<div class="lift" style="flex: 1 1 440px; min-width: 0; box-sizing: border-box; background: #FFFFFF; border: 1px solid #E1E4E8; border-radius: 12px; padding: 28px; box-shadow: 0 1px 2px rgba(15,23,42,0.05); display: flex; flex-direction: column; gap: 14px">
-<span style="align-self: flex-start; font-size: 12px; font-weight: 600; letter-spacing: 0.04em; padding: 5px 10px; border-radius: 999px; background: #E3E8EF; color: #3E5670">embinx</span>
-<h3 style="margin: 0; font-size: 21px; line-height: 1.3; font-weight: 600">CANopen node discovery redesign</h3>
-<p style="margin: 0; font-size: 15px; color: #5A6270">Redesigned node discovery and address assignment. Per-node processing time dropped by 82.5%, from 20 to 3.5 seconds, with support for up to 64 nodes.</p>
-<div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto">
-<span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #E9EBEE; border: 1px solid #D3D8DF">CANopen</span>
-<span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #E9EBEE; border: 1px solid #D3D8DF">CAN/FDCAN</span>
+<div style="padding: 24px; display: flex; flex-direction: column; gap: 12px; flex: 1">
+<h3 style="margin: 0; font-size: 20px; line-height: 1.3; font-weight: 600"><a href="https://github.com/zaaynn123/ESP32_Base_Control_Websockets" style="color: #F2F2F2">ESP32 Base Control over WebSockets</a></h3>
+<p style="margin: 0; font-size: 15px; color: #A3A3A3">Wireless control of a mobile platform from a phone or laptop browser. The ESP32 runs its own Wi-Fi network, serves the control page from flash and receives drive and steering commands over a WebSocket, driving the motors through H-bridges.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; padding-top: 4px"><span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #1E1E1E; border: 1px solid #333333">ESP32</span><span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #1E1E1E; border: 1px solid #333333">ESP-IDF</span><span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #1E1E1E; border: 1px solid #333333">WebSockets</span><span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #1E1E1E; border: 1px solid #333333">Motor control</span></div>
+<a class="repo" href="https://github.com/zaaynn123/ESP32_Base_Control_Websockets" style="font-size: 14px; font-weight: 600; color: #6E9BF5">View on GitHub &rarr;</a>
 </div>
-</div>
-
-<div class="lift" style="flex: 1 1 440px; min-width: 0; box-sizing: border-box; background: #FFFFFF; border: 1px solid #E1E4E8; border-radius: 12px; padding: 28px; box-shadow: 0 1px 2px rgba(15,23,42,0.05); display: flex; flex-direction: column; gap: 14px">
-<span style="align-self: flex-start; font-size: 12px; font-weight: 600; letter-spacing: 0.04em; padding: 5px 10px; border-radius: 999px; background: #E3E8EF; color: #3E5670">embinx</span>
-<h3 style="margin: 0; font-size: 21px; line-height: 1.3; font-weight: 600">Dual bootloader with fail-safe recovery</h3>
-<p style="margin: 0; font-size: 15px; color: #5A6270">Dual-bootloader architecture with automatic recovery and firmware update. I also investigated recurring update failures to improve reliability in the field.</p>
-<div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto">
-<span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #E9EBEE; border: 1px solid #D3D8DF">Bootloader</span>
-<span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #E9EBEE; border: 1px solid #D3D8DF">Firmware update</span>
-<span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #E9EBEE; border: 1px solid #D3D8DF">HIL testing</span>
-</div>
-</div>
-
-<div class="lift" style="flex: 1 1 440px; min-width: 0; box-sizing: border-box; background: #FFFFFF; border: 1px solid #E1E4E8; border-radius: 12px; padding: 28px; box-shadow: 0 1px 2px rgba(15,23,42,0.05); display: flex; flex-direction: column; gap: 14px">
-<span style="align-self: flex-start; font-size: 12px; font-weight: 600; letter-spacing: 0.04em; padding: 5px 10px; border-radius: 999px; background: #E3E8EF; color: #3E5670">embinx</span>
-<h3 style="margin: 0; font-size: 21px; line-height: 1.3; font-weight: 600">STM32 embedded security</h3>
-<p style="margin: 0; font-size: 15px; color: #5A6270">Secure boot and firmware install with SBSFU and SFI, hardware-accelerated cryptography, and OTFDEC encryption with on-the-fly decryption of external Flash. PSA Crypto integrated with wolfSSL.</p>
-<div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto">
-<span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #E9EBEE; border: 1px solid #D3D8DF">SBSFU</span>
-<span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #E9EBEE; border: 1px solid #D3D8DF">SFI</span>
-<span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #E9EBEE; border: 1px solid #D3D8DF">OTFDEC</span>
-<span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #E9EBEE; border: 1px solid #D3D8DF">PSA Crypto</span>
-<span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #E9EBEE; border: 1px solid #D3D8DF">wolfSSL</span>
 </div>
 </div>
 
-<div class="lift" style="flex: 1 1 440px; min-width: 0; box-sizing: border-box; background: #FFFFFF; border: 1px solid #E1E4E8; border-radius: 12px; padding: 28px; box-shadow: 0 1px 2px rgba(15,23,42,0.05); display: flex; flex-direction: column; gap: 14px">
-<span style="align-self: flex-start; font-size: 12px; font-weight: 600; letter-spacing: 0.04em; padding: 5px 10px; border-radius: 999px; background: #E3E8EF; color: #3E5670">embinx</span>
-<h3 style="margin: 0; font-size: 21px; line-height: 1.3; font-weight: 600">BLE asset localisation</h3>
-<p style="margin: 0; font-size: 15px; color: #5A6270">Locates assets by combining Angle of Arrival positioning with RSSI-based distance estimation, smoothed with Kalman filtering.</p>
-<div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto">
-<span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #E9EBEE; border: 1px solid #D3D8DF">BLE</span>
-<span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #E9EBEE; border: 1px solid #D3D8DF">Angle of Arrival</span>
-<span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #E9EBEE; border: 1px solid #D3D8DF">RSSI</span>
-<span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #E9EBEE; border: 1px solid #D3D8DF">Kalman filter</span>
+<h3 style="margin: 48px 0 20px 0; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: #8A8A8A; font-weight: 500">Embedded firmware and drivers</h3>
+<div style="display: flex; flex-wrap: wrap; gap: 24px">
+<div class="lift" style="flex: 1 1 320px; max-width: 100%; min-width: 0; box-sizing: border-box; background: #161616; border: 1px solid #2A2A2A; border-radius: 12px; overflow: hidden; box-shadow: 0 1px 2px rgba(15,23,42,0.05); display: flex; flex-direction: column">
+
+<div style="padding: 24px; display: flex; flex-direction: column; gap: 12px; flex: 1">
+<h3 style="margin: 0; font-size: 20px; line-height: 1.3; font-weight: 600"><a href="https://github.com/zaaynn123/STM32H755ZI-Ethernet-using-LWIP" style="color: #F2F2F2">Ethernet with LwIP on the STM32H755</a></h3>
+<p style="margin: 0; font-size: 15px; color: #A3A3A3">Ethernet networking on the dual-core STM32H755ZI with the LwIP TCP/IP stack on FreeRTOS. The Cortex-M7 core runs a UDP server with a static IP address, and the board answers ping. Builds in STM32CubeIDE or from the command line.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; padding-top: 4px"><span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #1E1E1E; border: 1px solid #333333">STM32H7</span><span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #1E1E1E; border: 1px solid #333333">LwIP</span><span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #1E1E1E; border: 1px solid #333333">FreeRTOS</span><span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #1E1E1E; border: 1px solid #333333">Ethernet</span><span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #1E1E1E; border: 1px solid #333333">UDP</span></div>
+<a class="repo" href="https://github.com/zaaynn123/STM32H755ZI-Ethernet-using-LWIP" style="font-size: 14px; font-weight: 600; color: #6E9BF5">View on GitHub &rarr;</a>
+</div>
+</div>
+<div class="lift" style="flex: 1 1 320px; max-width: 100%; min-width: 0; box-sizing: border-box; background: #161616; border: 1px solid #2A2A2A; border-radius: 12px; overflow: hidden; box-shadow: 0 1px 2px rgba(15,23,42,0.05); display: flex; flex-direction: column">
+
+<div style="padding: 24px; display: flex; flex-direction: column; gap: 12px; flex: 1">
+<h3 style="margin: 0; font-size: 20px; line-height: 1.3; font-weight: 600"><a href="https://github.com/zaaynn123/Modbus-driver-for-both-Master-and-Slave-for-STM32" style="color: #F2F2F2">Modbus RTU Driver (Master and Slave)</a></h3>
+<p style="margin: 0; font-size: 15px; color: #A3A3A3">A lightweight Modbus RTU driver for STM32 in C. The same code runs as a master that polls other devices, or as a slave that answers a PLC, HMI or SCADA system, over RS-485 or UART.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; padding-top: 4px"><span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #1E1E1E; border: 1px solid #333333">Modbus RTU</span><span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #1E1E1E; border: 1px solid #333333">RS-485</span><span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #1E1E1E; border: 1px solid #333333">STM32 HAL</span><span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #1E1E1E; border: 1px solid #333333">C</span></div>
+<a class="repo" href="https://github.com/zaaynn123/Modbus-driver-for-both-Master-and-Slave-for-STM32" style="font-size: 14px; font-weight: 600; color: #6E9BF5">View on GitHub &rarr;</a>
+</div>
+</div>
+<div class="lift" style="flex: 1 1 320px; max-width: 100%; min-width: 0; box-sizing: border-box; background: #161616; border: 1px solid #2A2A2A; border-radius: 12px; overflow: hidden; box-shadow: 0 1px 2px rgba(15,23,42,0.05); display: flex; flex-direction: column">
+
+<div style="padding: 24px; display: flex; flex-direction: column; gap: 12px; flex: 1">
+<h3 style="margin: 0; font-size: 20px; line-height: 1.3; font-weight: 600"><a href="https://github.com/zaaynn123/WS2812B-Led-Strip-Driver-for-STM32" style="color: #F2F2F2">WS2812B LED Strip Driver</a></h3>
+<p style="margin: 0; font-size: 15px; color: #A3A3A3">A driver for addressable RGB LED strips that generates the single-wire protocol with a timer in PWM mode fed by DMA, so every bit has exact hardware timing and the CPU never toggles the pin.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; padding-top: 4px"><span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #1E1E1E; border: 1px solid #333333">STM32</span><span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #1E1E1E; border: 1px solid #333333">Timer PWM</span><span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #1E1E1E; border: 1px solid #333333">DMA</span><span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #1E1E1E; border: 1px solid #333333">C</span></div>
+<a class="repo" href="https://github.com/zaaynn123/WS2812B-Led-Strip-Driver-for-STM32" style="font-size: 14px; font-weight: 600; color: #6E9BF5">View on GitHub &rarr;</a>
+</div>
+</div>
+<div class="lift" style="flex: 1 1 320px; max-width: 100%; min-width: 0; box-sizing: border-box; background: #161616; border: 1px solid #2A2A2A; border-radius: 12px; overflow: hidden; box-shadow: 0 1px 2px rgba(15,23,42,0.05); display: flex; flex-direction: column">
+
+<div style="padding: 24px; display: flex; flex-direction: column; gap: 12px; flex: 1">
+<h3 style="margin: 0; font-size: 20px; line-height: 1.3; font-weight: 600"><a href="https://github.com/zaaynn123/Generic-EEPROM-I2c-Driver-library-for-STM32" style="color: #F2F2F2">I2C EEPROM Driver with Persistent FIFOs</a></h3>
+<p style="margin: 0; font-size: 15px; color: #A3A3A3">A driver for 24Cxx I2C EEPROMs that splits writes safely at page boundaries and divides the memory into sections that work as FIFOs, whose state survives resets and power loss.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; padding-top: 4px"><span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #1E1E1E; border: 1px solid #333333">STM32</span><span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #1E1E1E; border: 1px solid #333333">I2C</span><span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #1E1E1E; border: 1px solid #333333">EEPROM</span><span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #1E1E1E; border: 1px solid #333333">C</span></div>
+<a class="repo" href="https://github.com/zaaynn123/Generic-EEPROM-I2c-Driver-library-for-STM32" style="font-size: 14px; font-weight: 600; color: #6E9BF5">View on GitHub &rarr;</a>
+</div>
+</div>
+<div class="lift" style="flex: 1 1 320px; max-width: 100%; min-width: 0; box-sizing: border-box; background: #161616; border: 1px solid #2A2A2A; border-radius: 12px; overflow: hidden; box-shadow: 0 1px 2px rgba(15,23,42,0.05); display: flex; flex-direction: column">
+
+<div style="padding: 24px; display: flex; flex-direction: column; gap: 12px; flex: 1">
+<h3 style="margin: 0; font-size: 20px; line-height: 1.3; font-weight: 600"><a href="https://github.com/zaaynn123/Wifi_Library_ESP32_IDF" style="color: #F2F2F2">Wi-Fi Library for ESP32</a></h3>
+<p style="margin: 0; font-size: 15px; color: #A3A3A3">A reusable ESP-IDF component that wraps the ESP32 Wi-Fi driver in six functions for station mode, access point mode, scanning and reconnection. Every call returns an error code instead of rebooting the board.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; padding-top: 4px"><span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #1E1E1E; border: 1px solid #333333">ESP32</span><span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #1E1E1E; border: 1px solid #333333">ESP-IDF</span><span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #1E1E1E; border: 1px solid #333333">Wi-Fi</span><span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #1E1E1E; border: 1px solid #333333">C</span></div>
+<a class="repo" href="https://github.com/zaaynn123/Wifi_Library_ESP32_IDF" style="font-size: 14px; font-weight: 600; color: #6E9BF5">View on GitHub &rarr;</a>
+</div>
 </div>
 </div>
 
-<div class="lift" style="flex: 1 1 440px; min-width: 0; box-sizing: border-box; background: #FFFFFF; border: 1px solid #E1E4E8; border-radius: 12px; padding: 28px; box-shadow: 0 1px 2px rgba(15,23,42,0.05); display: flex; flex-direction: column; gap: 14px">
-<span style="align-self: flex-start; font-size: 12px; font-weight: 600; letter-spacing: 0.04em; padding: 5px 10px; border-radius: 999px; background: #E3E8EF; color: #3E5670">embinx</span>
-<h3 style="margin: 0; font-size: 21px; line-height: 1.3; font-weight: 600">HVAC control and fire protection</h3>
-<p style="margin: 0; font-size: 15px; color: #5A6270">PID-based control of temperature, humidity and valve actuation, plus fire-protection functions that detect human presence and respond automatically.</p>
-<div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto">
-<span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #E9EBEE; border: 1px solid #D3D8DF">PID control</span>
-<span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #E9EBEE; border: 1px solid #D3D8DF">HVAC</span>
-<span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #E9EBEE; border: 1px solid #D3D8DF">Presence detection</span>
+<h3 style="margin: 48px 0 20px 0; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: #8A8A8A; font-weight: 500">Computer vision, AI and FPGA</h3>
+<div style="display: flex; flex-wrap: wrap; gap: 24px">
+<div class="lift" style="flex: 1 1 320px; max-width: 100%; min-width: 0; box-sizing: border-box; background: #161616; border: 1px solid #2A2A2A; border-radius: 12px; overflow: hidden; box-shadow: 0 1px 2px rgba(15,23,42,0.05); display: flex; flex-direction: column">
+<a href="https://github.com/zaaynn123/Deeplabv3_mobilenetv2" tabindex="-1" aria-hidden="true"><img class="card-img" src="assets/projects/deeplab.jpg" alt="Street images with ground truth and predicted segmentation" loading="lazy" width="720" height="450"></a>
+<div style="padding: 24px; display: flex; flex-direction: column; gap: 12px; flex: 1">
+<h3 style="margin: 0; font-size: 20px; line-height: 1.3; font-weight: 600"><a href="https://github.com/zaaynn123/Deeplabv3_mobilenetv2" style="color: #F2F2F2">Semantic Segmentation with DeepLabV3</a></h3>
+<p style="margin: 0; font-size: 15px; color: #A3A3A3">Pixel-level scene understanding for autonomous driving. A DeepLabV3 network with a lightweight MobileNetV2 backbone labels every pixel of a street image as one of 11 classes, reaching 75.8% mean IoU on the Cityscapes validation set.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; padding-top: 4px"><span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #1E1E1E; border: 1px solid #333333">PyTorch</span><span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #1E1E1E; border: 1px solid #333333">DeepLabV3</span><span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #1E1E1E; border: 1px solid #333333">MobileNetV2</span><span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #1E1E1E; border: 1px solid #333333">Cityscapes</span></div>
+<a class="repo" href="https://github.com/zaaynn123/Deeplabv3_mobilenetv2" style="font-size: 14px; font-weight: 600; color: #6E9BF5">View on GitHub &rarr;</a>
+</div>
+</div>
+<div class="lift" style="flex: 1 1 320px; max-width: 100%; min-width: 0; box-sizing: border-box; background: #161616; border: 1px solid #2A2A2A; border-radius: 12px; overflow: hidden; box-shadow: 0 1px 2px rgba(15,23,42,0.05); display: flex; flex-direction: column">
+<a href="https://github.com/zaaynn123/Car_Parking_Detector" tabindex="-1" aria-hidden="true"><img class="card-img" src="assets/projects/parking.jpg" alt="Parking lot with free spaces marked green and taken spaces red" loading="lazy" width="720" height="450"></a>
+<div style="padding: 24px; display: flex; flex-direction: column; gap: 12px; flex: 1">
+<h3 style="margin: 0; font-size: 20px; line-height: 1.3; font-weight: 600"><a href="https://github.com/zaaynn123/Car_Parking_Detector" style="color: #F2F2F2">Car Parking Space Detector</a></h3>
+<p style="margin: 0; font-size: 15px; color: #A3A3A3">Counts free parking spaces in video from a fixed overhead camera using classical image processing with OpenCV. No neural network or training data is needed, and it runs in real time on a laptop CPU.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; padding-top: 4px"><span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #1E1E1E; border: 1px solid #333333">OpenCV</span><span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #1E1E1E; border: 1px solid #333333">Python</span><span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #1E1E1E; border: 1px solid #333333">Image processing</span></div>
+<a class="repo" href="https://github.com/zaaynn123/Car_Parking_Detector" style="font-size: 14px; font-weight: 600; color: #6E9BF5">View on GitHub &rarr;</a>
+</div>
+</div>
+<div class="lift" style="flex: 1 1 320px; max-width: 100%; min-width: 0; box-sizing: border-box; background: #161616; border: 1px solid #2A2A2A; border-radius: 12px; overflow: hidden; box-shadow: 0 1px 2px rgba(15,23,42,0.05); display: flex; flex-direction: column">
+<a href="https://github.com/zaaynn123/VGA_FPGA" tabindex="-1" aria-hidden="true"><img class="card-img" src="assets/projects/vga.jpg" alt="The eight VGA test patterns" loading="lazy" width="720" height="450"></a>
+<div style="padding: 24px; display: flex; flex-direction: column; gap: 12px; flex: 1">
+<h3 style="margin: 0; font-size: 20px; line-height: 1.3; font-weight: 600"><a href="https://github.com/zaaynn123/VGA_FPGA" style="color: #F2F2F2">VGA Test Pattern Generator on FPGA</a></h3>
+<p style="margin: 0; font-size: 15px; color: #A3A3A3">A Verilog VGA controller for the Nexys 3 (Spartan-6) board that drives any monitor at 640&times;480 at 60 Hz. Three switches choose one of eight standard test patterns for checking colours, geometry and dead pixels, verified in a testbench.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; padding-top: 4px"><span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #1E1E1E; border: 1px solid #333333">Verilog</span><span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #1E1E1E; border: 1px solid #333333">FPGA</span><span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #1E1E1E; border: 1px solid #333333">Spartan-6</span><span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #1E1E1E; border: 1px solid #333333">VGA</span></div>
+<a class="repo" href="https://github.com/zaaynn123/VGA_FPGA" style="font-size: 14px; font-weight: 600; color: #6E9BF5">View on GitHub &rarr;</a>
+</div>
+</div>
 </div>
 </div>
 
-<div class="lift" style="flex: 1 1 440px; min-width: 0; box-sizing: border-box; background: #FFFFFF; border: 1px solid #E1E4E8; border-radius: 12px; padding: 28px; box-shadow: 0 1px 2px rgba(15,23,42,0.05); display: flex; flex-direction: column; gap: 14px">
-<span style="align-self: flex-start; font-size: 12px; font-weight: 600; letter-spacing: 0.04em; padding: 5px 10px; border-radius: 999px; background: #E3E8EF; color: #3E5670">embinx</span>
-<h3 style="margin: 0; font-size: 21px; line-height: 1.3; font-weight: 600">Dual-core variable-frequency drive</h3>
-<p style="margin: 0; font-size: 15px; color: #5A6270">An STM32 runs real-time motor control while an ESP32 provides web-based monitoring, configuration and remote operation.</p>
-<div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto">
-<span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #E9EBEE; border: 1px solid #D3D8DF">STM32</span>
-<span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #E9EBEE; border: 1px solid #D3D8DF">ESP32</span>
-<span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #E9EBEE; border: 1px solid #D3D8DF">Motor control</span>
-</div>
-</div>
+<!-- Professional projects -->
+<div id="professional" style="max-width: 1120px; margin: 0 auto; padding: 72px 32px 96px 32px; box-sizing: border-box; scroll-margin-top: 16px">
 
-<div class="lift" style="flex: 1 1 440px; min-width: 0; box-sizing: border-box; background: #FFFFFF; border: 1px solid #E1E4E8; border-radius: 12px; padding: 28px; box-shadow: 0 1px 2px rgba(15,23,42,0.05); display: flex; flex-direction: column; gap: 14px">
-<span style="align-self: flex-start; font-size: 12px; font-weight: 600; letter-spacing: 0.04em; padding: 5px 10px; border-radius: 999px; background: #E3E8EF; color: #3E5670">embinx</span>
-<h3 style="margin: 0; font-size: 21px; line-height: 1.3; font-weight: 600">Class 0.2 three-phase energy analyser</h3>
-<p style="margin: 0; font-size: 15px; color: #5A6270">Firmware on an Atmel SAM Energy Meter IC with real-time energy measurement, Modbus RTU/TCP communication and cloud connectivity.</p>
-<div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto">
-<span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #E9EBEE; border: 1px solid #D3D8DF">Atmel SAM</span>
-<span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #E9EBEE; border: 1px solid #D3D8DF">Modbus RTU/TCP</span>
-<span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #E9EBEE; border: 1px solid #D3D8DF">Cloud</span>
+<div style="display: flex; flex-direction: column; gap: 12px; max-width: 760px">
+<span style="font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: #6E9BF5">2024 to present</span>
+<h2 style="margin: 0; font-family: 'Space Grotesk', 'Inter', system-ui, sans-serif; font-size: clamp(28px, 4vw, 38px); line-height: 1.15; font-weight: 700; letter-spacing: -0.02em">Professional projects</h2>
+<p style="margin: 0; font-size: 16px; color: #A3A3A3">At Embinx, formerly EPTeck Pakistan, the R&amp;D branch of Epteck GmbH. Reecon and RewellX are Embinx products on the market, and the others are in development.</p>
 </div>
+<div style="display: flex; flex-direction: column; gap: 24px; margin-top: 40px">
+<div class="pro" style="box-sizing: border-box; background: #161616; border: 1px solid #2A2A2A; border-radius: 12px; padding: 32px; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px">
+<h3 style="margin: 0; font-size: 22px; line-height: 1.3; font-weight: 600; color: #F2F2F2">Reecon Class 0.2 Three-Phase Energy Analyser</h3>
+<span style="align-self: flex-start; font-size: 12px; font-weight: 600; letter-spacing: 0.04em; padding: 5px 10px; border-radius: 999px; background: #14213D; color: #6E9BF5">In production</span>
 </div>
+<p>Reecon is an energy management system for factories and commercial buildings. Panel-mount and rail-mount smart meters measure a site's energy use, and a cloud dashboard turns the readings into fault alerts, cost tracking and billing reports.</p><p>I developed the firmware for the Class 0.2 three-phase energy analyser at the heart of the system, running on an Atmel SAM energy-meter chip. It performs real-time measurement on all three phases, and Class 0.2 means the readings must stay within 0.2% of the true value. I added Modbus RTU and Modbus TCP so the meter connects to existing SCADA and supervisory systems, built the cloud connectivity that feeds the remote dashboard, and implemented the meter's LCD and OLED user interface.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; padding-top: 4px"><span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #1E1E1E; border: 1px solid #333333">Atmel SAM</span><span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #1E1E1E; border: 1px solid #333333">Three-phase metering</span><span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #1E1E1E; border: 1px solid #333333">Modbus RTU/TCP</span><span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #1E1E1E; border: 1px solid #333333">SCADA</span><span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #1E1E1E; border: 1px solid #333333">Cloud</span><span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #1E1E1E; border: 1px solid #333333">LCD/OLED</span></div>
+<a href="https://embinx.com/products/reecon/" style="font-size: 14px; font-weight: 600; color: #6E9BF5" class="repo">Product page &rarr;</a>
+</div>
+<div class="pro" style="box-sizing: border-box; background: #161616; border: 1px solid #2A2A2A; border-radius: 12px; padding: 32px; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px">
+<h3 style="margin: 0; font-size: 22px; line-height: 1.3; font-weight: 600; color: #F2F2F2">RewellX IoT Smart Irrigation Controller</h3>
+<span style="align-self: flex-start; font-size: 12px; font-weight: 600; letter-spacing: 0.04em; padding: 5px 10px; border-radius: 999px; background: #14213D; color: #6E9BF5">In production</span>
+</div>
+<p>RewellX is an irrigation and water-well pump controller. Farmers switch tube-well and submersible pumps from a phone, run irrigation on schedules or sensor readings, and the controller protects the motor against electrical faults. Because farms often have weak network coverage, it has to stay connected over several kinds of link.</p><p>I designed the device provisioning and onboarding flow over Bluetooth Low Energy, so a new unit can be set up from a phone in the field. I worked on the 2G/4G GSM and LoRaWAN communication layers and added dynamic Modbus support, so the controller can talk to different field equipment without firmware changes, while improving the wider firmware codebase.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; padding-top: 4px"><span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #1E1E1E; border: 1px solid #333333">BLE provisioning</span><span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #1E1E1E; border: 1px solid #333333">GSM 2G/4G</span><span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #1E1E1E; border: 1px solid #333333">LoRaWAN</span><span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #1E1E1E; border: 1px solid #333333">Modbus</span></div>
+<a href="https://embinx.com/products/rewellx/" style="font-size: 14px; font-weight: 600; color: #6E9BF5" class="repo">Product page &rarr;</a>
+</div>
+<div class="pro" style="box-sizing: border-box; background: #161616; border: 1px solid #2A2A2A; border-radius: 12px; padding: 32px; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px">
+<h3 style="margin: 0; font-size: 22px; line-height: 1.3; font-weight: 600; color: #F2F2F2">Smart VFD Controller</h3>
+<span style="align-self: flex-start; font-size: 12px; font-weight: 600; letter-spacing: 0.04em; padding: 5px 10px; border-radius: 999px; background: #1E1E1E; color: #BDBDBD">In development</span>
+</div>
+<p>A variable-frequency drive controls the speed and torque of an industrial motor by varying the frequency and voltage it receives. This drive splits the work across two processors, so networking never disturbs the motor control.</p><p>An STM32 runs the real-time motor control, using field-oriented control (FOC) from the STM32 Motor Control SDK to regulate torque and speed. An ESP32 provides a web interface for monitoring, configuration and remote operation. I wrote Modbus slave firmware that collects live data from several ADCs and power-monitoring ICs so the drive reports its operating state, and integrated the drive with industrial systems through RS-485 Modbus RTU, analogue sensor inputs and relay outputs for PLC, HMI and SCADA control.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; padding-top: 4px"><span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #1E1E1E; border: 1px solid #333333">FOC</span><span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #1E1E1E; border: 1px solid #333333">STM32 Motor Control SDK</span><span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #1E1E1E; border: 1px solid #333333">ESP32</span><span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #1E1E1E; border: 1px solid #333333">Modbus</span><span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #1E1E1E; border: 1px solid #333333">RS-485</span><span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #1E1E1E; border: 1px solid #333333">PLC/HMI/SCADA</span></div>
 
-<div class="lift" style="flex: 1 1 440px; min-width: 0; box-sizing: border-box; background: #FFFFFF; border: 1px solid #E1E4E8; border-radius: 12px; padding: 28px; box-shadow: 0 1px 2px rgba(15,23,42,0.05); display: flex; flex-direction: column; gap: 14px">
-<span style="align-self: flex-start; font-size: 12px; font-weight: 600; letter-spacing: 0.04em; padding: 5px 10px; border-radius: 999px; background: #E3E8EF; color: #3E5670">embinx</span>
-<h3 style="margin: 0; font-size: 21px; line-height: 1.3; font-weight: 600">IoT smart irrigation</h3>
-<p style="margin: 0; font-size: 15px; color: #5A6270">Remote monitoring and control over Wi-Fi, GSM and LoRaWAN, with over-the-air firmware updates.</p>
-<div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto">
-<span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #E9EBEE; border: 1px solid #D3D8DF">Wi-Fi</span>
-<span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #E9EBEE; border: 1px solid #D3D8DF">GSM</span>
-<span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #E9EBEE; border: 1px solid #D3D8DF">LoRaWAN</span>
-<span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #E9EBEE; border: 1px solid #D3D8DF">OTA</span>
 </div>
+<div class="pro" style="box-sizing: border-box; background: #161616; border: 1px solid #2A2A2A; border-radius: 12px; padding: 32px; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px">
+<h3 style="margin: 0; font-size: 22px; line-height: 1.3; font-weight: 600; color: #F2F2F2">HVAC Control System</h3>
+<span style="align-self: flex-start; font-size: 12px; font-weight: 600; letter-spacing: 0.04em; padding: 5px 10px; border-radius: 999px; background: #1E1E1E; color: #BDBDBD">In development</span>
 </div>
+<p>My largest project: a building HVAC controller with an integrated fire-protection module, built as a network of controllers that must run reliably for years and update safely in the field. On the control side I implemented PID control of temperature and humidity driving the valve actuators, and the fire-protection module detects human presence and responds automatically.</p><p><b>Reliability.</b> I built a dual-bootloader architecture with automatic fail-safe recovery, so a failed update cannot leave a unit unusable, and traced and fixed the recurring update failures seen in the field. I enabled booting and executing code from SDRAM and external Flash, and wrote a Python update tool that handles every update path between the bootloaders and applications, including selection between A and B application images.</p><p><b>Security.</b> Secure boot and secure firmware update (SBSFU), secure firmware installation (SFI), hardware-accelerated cryptography, encryption of external Flash with on-the-fly decryption (OTFDEC), and PSA Crypto integrated with wolfSSL.</p><p><b>Networking.</b> I implemented the CANopen architecture that links the controllers and redesigned node discovery and address assignment, cutting the time per node by 82.5%, from 20 seconds to 3.5 seconds, while raising the network size to 64 nodes.</p><p><b>Testing.</b> I wrote Python test automation and used hardware-in-the-loop testing to validate the control logic and track down firmware and hardware integration issues.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; padding-top: 4px"><span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #1E1E1E; border: 1px solid #333333">PID control</span><span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #1E1E1E; border: 1px solid #333333">CANopen</span><span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #1E1E1E; border: 1px solid #333333">Dual bootloader</span><span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #1E1E1E; border: 1px solid #333333">SBSFU</span><span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #1E1E1E; border: 1px solid #333333">OTFDEC</span><span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #1E1E1E; border: 1px solid #333333">wolfSSL</span><span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #1E1E1E; border: 1px solid #333333">HIL testing</span><span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #1E1E1E; border: 1px solid #333333">Python</span></div>
 
-<div class="lift" style="flex: 1 1 440px; min-width: 0; box-sizing: border-box; background: #FFFFFF; border: 1px solid #E1E4E8; border-radius: 12px; padding: 28px; box-shadow: 0 1px 2px rgba(15,23,42,0.05); display: flex; flex-direction: column; gap: 14px">
-<span style="align-self: flex-start; font-size: 12px; font-weight: 600; letter-spacing: 0.04em; padding: 5px 10px; border-radius: 999px; background: #E3E8EF; color: #3E5670">embinx</span>
-<h3 style="margin: 0; font-size: 21px; line-height: 1.3; font-weight: 600">PMIC firmware R&amp;D</h3>
-<p style="margin: 0; font-size: 15px; color: #5A6270">Firmware for a power-management IC covering power sequencing, voltage and current monitoring, fault detection and automatic protection.</p>
-<div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto">
-<span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #E9EBEE; border: 1px solid #D3D8DF">PMIC</span>
-<span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #E9EBEE; border: 1px solid #D3D8DF">Power sequencing</span>
-<span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #E9EBEE; border: 1px solid #D3D8DF">Fault detection</span>
 </div>
+<div class="pro" style="box-sizing: border-box; background: #161616; border: 1px solid #2A2A2A; border-radius: 12px; padding: 32px; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px">
+<h3 style="margin: 0; font-size: 22px; line-height: 1.3; font-weight: 600; color: #F2F2F2">Battery Rack Management System</h3>
+<span style="align-self: flex-start; font-size: 12px; font-weight: 600; letter-spacing: 0.04em; padding: 5px 10px; border-radius: 999px; background: #1E1E1E; color: #BDBDBD">In development</span>
 </div>
+<p>A battery rack is a grid of slots arranged in rows and columns where batteries are placed, stored and removed. The system has to know at all times which slots hold a battery and keep the backend up to date as batteries come and go.</p><p>The firmware monitors every slot with infrared sensors, detects when a battery is placed or removed, and updates the state of the rack. I led the migration of the device's communication from HTTP to MQTT, a lighter publish and subscribe protocol that suits frequent status updates from many devices, and improved the onboarding of new racks, the lighting schemes, the control logic and the communication with the backend.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; padding-top: 4px"><span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #1E1E1E; border: 1px solid #333333">MQTT</span><span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #1E1E1E; border: 1px solid #333333">IR sensing</span><span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #1E1E1E; border: 1px solid #333333">Device onboarding</span><span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #1E1E1E; border: 1px solid #333333">Backend integration</span></div>
 
-<div class="lift" style="flex: 1 1 440px; min-width: 0; box-sizing: border-box; background: #FFFFFF; border: 1px solid #E1E4E8; border-radius: 12px; padding: 28px; box-shadow: 0 1px 2px rgba(15,23,42,0.05); display: flex; flex-direction: column; gap: 14px">
-<span style="align-self: flex-start; font-size: 12px; font-weight: 600; letter-spacing: 0.04em; padding: 5px 10px; border-radius: 999px; background: #E3E8EF; color: #3E5670">embinx</span>
-<h3 style="margin: 0; font-size: 21px; line-height: 1.3; font-weight: 600">Battery rack and connected devices</h3>
-<p style="margin: 0; font-size: 15px; color: #5A6270">Firmware for battery racks and connected devices, including migration from HTTP to MQTT and device provisioning.</p>
-<div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto">
-<span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #E9EBEE; border: 1px solid #D3D8DF">MQTT</span>
-<span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #E9EBEE; border: 1px solid #D3D8DF">Provisioning</span>
-<span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #E9EBEE; border: 1px solid #D3D8DF">Battery systems</span>
 </div>
+<div class="pro" style="box-sizing: border-box; background: #161616; border: 1px solid #2A2A2A; border-radius: 12px; padding: 32px; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px">
+<h3 style="margin: 0; font-size: 22px; line-height: 1.3; font-weight: 600; color: #F2F2F2">Power Management IC (PMIC)</h3>
+<span style="align-self: flex-start; font-size: 12px; font-weight: 600; letter-spacing: 0.04em; padding: 5px 10px; border-radius: 999px; background: #1E1E1E; color: #BDBDBD">In development</span>
 </div>
+<p>A power-management controller sits between the supply and the rest of a system and decides how and when everything is powered. If it gets this wrong, a power glitch can damage components or corrupt data.</p><p>I developed the firmware for an STM8-based power-management controller. It brings the system's supply rails up and down in the correct order, continuously monitors voltages and currents, and detects faults and power failures, reacting automatically to protect the system. Beyond protection, the firmware manages power use to reduce the system's energy consumption.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; padding-top: 4px"><span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #1E1E1E; border: 1px solid #333333">STM8</span><span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #1E1E1E; border: 1px solid #333333">Power sequencing</span><span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #1E1E1E; border: 1px solid #333333">Voltage and current monitoring</span><span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #1E1E1E; border: 1px solid #333333">Fault protection</span></div>
 
+</div>
+<div class="pro" style="box-sizing: border-box; background: #161616; border: 1px solid #2A2A2A; border-radius: 12px; padding: 32px; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px">
+<h3 style="margin: 0; font-size: 22px; line-height: 1.3; font-weight: 600; color: #F2F2F2">BLE Asset Tracker</h3>
+<span style="align-self: flex-start; font-size: 12px; font-weight: 600; letter-spacing: 0.04em; padding: 5px 10px; border-radius: 999px; background: #1E1E1E; color: #BDBDBD">In development</span>
+</div>
+<p>The system locates tagged assets indoors in real time, where GPS does not work.</p><p>It is built on Nordic nRF52 devices and combines two Bluetooth Low Energy methods: Angle of Arrival, which finds the direction a signal comes from, and RSSI, which estimates distance from signal strength. Kalman filtering smooths the noisy readings into a stable estimate, and the measurements are sent over UDP to a Python program that calculates each asset's position.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; padding-top: 4px"><span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #1E1E1E; border: 1px solid #333333">nRF52</span><span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #1E1E1E; border: 1px solid #333333">BLE AoA</span><span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #1E1E1E; border: 1px solid #333333">RSSI</span><span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #1E1E1E; border: 1px solid #333333">Kalman filter</span><span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #1E1E1E; border: 1px solid #333333">UDP</span><span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #1E1E1E; border: 1px solid #333333">Python</span></div>
+
+</div>
+<div class="pro" style="box-sizing: border-box; background: #161616; border: 1px solid #2A2A2A; border-radius: 12px; padding: 32px; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px">
+<h3 style="margin: 0; font-size: 22px; line-height: 1.3; font-weight: 600; color: #F2F2F2">Sleep Trainer</h3>
+<span style="align-self: flex-start; font-size: 12px; font-weight: 600; letter-spacing: 0.04em; padding: 5px 10px; border-radius: 999px; background: #1E1E1E; color: #BDBDBD">In development</span>
+</div>
+<p>An ESP32-based sleep trainer with a display and several other features. I led the R&D on two parts of it: improving the Wi-Fi signal strength and optimising the audio performance.</p><p>On the audio side I worked with Espressif's ESP-ADF framework and the ES8388 audio codec, covering WAV playback and the routing of audio through the device.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; padding-top: 4px"><span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #1E1E1E; border: 1px solid #333333">ESP32</span><span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #1E1E1E; border: 1px solid #333333">ESP-ADF</span><span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #1E1E1E; border: 1px solid #333333">ES8388</span><span style="font-size: 13px; line-height: 1.2; padding: 6px 10px; border-radius: 999px; background: #1E1E1E; border: 1px solid #333333">Wi-Fi</span></div>
+
+</div>
 </div>
 </div>
 
 <!-- Footer -->
-<div style="width: 100%; background-color: #111317; color: #FFFFFF">
+<div style="width: 100%; background-color: #070707; color: #FFFFFF">
 <div style="max-width: 1120px; margin: 0 auto; padding: 48px 32px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px 48px">
 <span style="font-family: 'Space Grotesk', 'Inter', system-ui, sans-serif; font-size: 20px; font-weight: 600">Muhammad Zain Ul Abedeen</span>
 <div style="display: flex; flex-wrap: wrap; gap: 4px 28px">
